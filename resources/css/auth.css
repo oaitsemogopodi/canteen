@@ -102,6 +102,17 @@ body.auth-page { min-height: 100vh; margin: 0; background: var(--auth-paper); co
     .role-tab small { font-size: 7px; }
 }
 
+/* Cleaner role tabs without the raised shadow treatment */
+.role-tab,
+.role-tab:hover,
+.role-tab.is-active {
+    box-shadow: none;
+}
+.role-tab { border-color: #e0e4de; background: rgba(255,255,255,.72); }
+.role-tab.is-active { border-color: rgba(38,59,112,.42); border-bottom: 3px solid #229b60; background: #eef3ef; }
+.role-tab:hover:not(.is-active) { background: #fff; }
+.auth-mode-switch button.is-active { box-shadow: none; }
+
 /* ScanServe brand colors */
 :root { --auth-ink: #263b70; --auth-orange: #229b60; --auth-green: #229b60; --auth-paper: #f8f9f7; }
 .auth-story { background-color: #263b70; }
@@ -146,4 +157,25 @@ body.auth-page { min-height: 100vh; margin: 0; background: var(--auth-paper); co
 @media (max-width: 390px) {
     .role-tab b { font-size: 11px; }
     .role-tab small { font-size: 8px; }
+}
+
+/* Final auth tab treatment: flat surfaces, no box shadows. */
+body.auth-page .role-tab,
+body.auth-page .role-tab:hover,
+body.auth-page .role-tab.is-active,
+body.auth-page .auth-mode-switch button.is-active {
+    box-shadow: none !important;
+}
+body.auth-page .role-tab {
+    border-radius: 10px;
+    transition: background-color .22s ease, border-color .22s ease, color .22s ease;
+}
+body.auth-page .role-tab.is-active {
+    border-color: rgba(38, 59, 112, .45);
+    border-bottom: 3px solid #229b60;
+    background: #edf3ee;
+}
+body.auth-page .auth-mode-switch button.is-active {
+    border-radius: 9px;
+    background: #fff;
 }

@@ -41,7 +41,6 @@
                 </div>
                 <div class="hero-photo-wrap">
                     <img class="hero-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Fresh lunch bowl with greens, vegetables and grains" fetchpriority="high">
-                    <div class="photo-caption"><span>FRESHLY MADE, READY TO GO</span><span>01 / 01</span></div>
                     <div class="meal-preview"><span class="meal-preview-image" aria-hidden="true"></span><span><small>TODAY’S LUNCH</small><b>Harvest bowl</b></span><span class="meal-arrow" aria-hidden="true">↗</span></div>
                     <div class="approved-badge"><span aria-hidden="true">✓</span> Approved</div>
                 </div>
