@@ -102,7 +102,7 @@ body.auth-page { min-height: 100vh; margin: 0; background: var(--auth-paper); co
     .role-tab small { font-size: 7px; }
 }
 
-/* Cleaner role tabs without the raised shadow treatment */
+/*tabs */
 .role-tab,
 .role-tab:hover,
 .role-tab.is-active {
