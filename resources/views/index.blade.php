@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f7f7f2">
-    <link rel="icon" type="image/svg+xml" href="{{ asset('scanserve-mark.svg') }}">
+    <link rel="icon" type="image/png" href="{{ url('/assets/scanserve-logo.png') }}">
     <meta name="description" content="A simpler way to manage employee meals and cafeteria operations.">
     <title>Canteen</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
