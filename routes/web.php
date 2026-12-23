@@ -22,6 +22,12 @@ Route::view('/support', 'placeholder', [
 
 Route::view('/login', 'auth')->name('login');
 
+Route::view('/admin/dashboard', 'admin-dashboard')->name('admin.dashboard');
+
+foreach (['employees', 'cards', 'departments', 'meals', 'transactions', 'live-monitor', 'reports', 'settings'] as $adminPage) {
+    Route::view('/admin/'.$adminPage, 'admin-placeholder', ['page' => str($adminPage)->replace('-', ' ')->title()]);
+}
+
 Route::get('/assets/auth.css', function () {
     return response()->file(resource_path('css/auth.css'), [
         'Content-Type' => 'text/css; charset=UTF-8',
@@ -49,6 +55,9 @@ Route::get('/assets/app.js', function () {
         'Cache-Control' => 'no-cache, must-revalidate',
     ]);
 });
+
+Route::get('/assets/admin.css', fn () => response()->file(resource_path('css/admin.css'), ['Content-Type' => 'text/css; charset=UTF-8', 'Cache-Control' => 'no-cache, must-revalidate']));
+Route::get('/assets/admin.js', fn () => response()->file(resource_path('js/admin.js'), ['Content-Type' => 'text/javascript; charset=UTF-8', 'Cache-Control' => 'no-cache, must-revalidate']));
 
 Route::view('/privacy', 'placeholder', [
     'title' => 'Privacy',

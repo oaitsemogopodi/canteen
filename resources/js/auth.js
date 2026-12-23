@@ -1,5 +1,5 @@
 const roleConfig = {
-    admin: { name: 'Admin', signIn: 'Welcome back, Administrator.', signInText: 'Sign in to manage your cafeteria operations.', signUp: 'Create Administrator Account.', signUpText: 'Create an administrator account with an authorised invitation.', loginField: ['Email Address', 'email', 'email'], fields: ['Full Name', 'Email Address', 'Password', 'Confirm Password', 'Administrator Invitation Code'], notice: 'Administrator registration requires an authorised invitation.' },
+    admin: { name: 'Admin', signIn: 'Welcome back, Administrator.', signInText: 'Sign in to manage your cafeteria operations.', signUp: 'Create Administrator Account.', signUpText: 'Create your local prototype administrator account.', loginField: ['Email Address', 'email', 'email'], fields: ['Full Name', 'Email Address', 'Password', 'Confirm Password'], notice: 'Prototype only: this account is stored in this browser and is not secure.' },
     employee: { name: 'Employee', signIn: 'Welcome back.', signInText: 'Access your meals and employee account.', signUp: 'Activate Your Employee Account.', signUpText: 'Register using your organisation’s employee details.', loginField: ['Employee Number or Email Address', 'text', 'username'], fields: ['Employee Number', 'Full Name', 'Work Email Address', 'Password', 'Confirm Password'], notice: 'Employee activation is subject to verification against organisation records.' },
     cafeteria: { name: 'Cafeteria', signIn: 'Cafeteria Staff Access.', signInText: 'Access your cafeteria serving workspace.', signUp: 'Register Cafeteria Staff Account.', signUpText: 'Request access to cafeteria operations.', loginField: ['Staff Email or Username', 'text', 'username'], fields: ['Full Name', 'Staff ID', 'Work Email', 'Password', 'Confirm Password', 'Staff Invitation Code'], notice: 'Cafeteria staff accounts require an authorised invitation.' },
 };
@@ -52,8 +52,44 @@ const roleConfig = {
         const confirm = [...form.querySelectorAll('input')].find((input) => /confirm password/i.test(input.labels?.[0]?.textContent ?? ''));
         if (confirm && password && confirm.value !== password.value) { valid = false; confirm.setAttribute('aria-invalid', 'true'); confirm.closest('.field-wrap').querySelector('.field-error').textContent = 'Passwords do not match.'; }
         if (!valid) { form.querySelector('[aria-invalid="true"]')?.focus(); return; }
-        const button = form.querySelector('.auth-submit'); const label = document.querySelector('#submit-label'); button.disabled = true; label.textContent = 'Checking…';
-        window.setTimeout(() => { button.disabled = false; label.textContent = mode === 'signin' ? `Sign in as ${roleConfig[role].name}` : role === 'employee' ? 'Request account activation' : 'Request account access'; document.querySelector('#form-feedback').textContent = 'Frontend preview only. No account data was sent or changed.'; }, 450);
+        const button = form.querySelector('.auth-submit');
+        const label = document.querySelector('#submit-label');
+        button.disabled = true;
+        label.textContent = mode === 'signin' ? 'Signing in…' : 'Creating account…';
+        window.setTimeout(() => {
+            button.disabled = false;
+            if (role !== 'admin') {
+                label.textContent = mode === 'signin' ? `Sign in as ${roleConfig[role].name}` : 'Request account access';
+                document.querySelector('#form-feedback').textContent = 'This role is a frontend preview. No account data was sent.';
+                return;
+            }
+            const email = form.querySelector('#login-identity, #signup-1')?.value.trim().toLowerCase();
+            const passwordInput = mode === 'signin' ? form.querySelector('#login-password') : form.querySelector('#signup-2');
+            const passwordValue = passwordInput?.value ?? '';
+            const feedback = document.querySelector('#form-feedback');
+            if (mode === 'signup') {
+                const name = form.querySelector('#signup-0').value.trim();
+                const account = { name, email, password: passwordValue };
+                try {
+                    localStorage.setItem('scanserve.mock.admin.account', JSON.stringify(account));
+                    mode = 'signin';
+                    render();
+                    document.querySelector('#form-feedback').textContent = 'Prototype administrator account created. You can now sign in.';
+                } catch {
+                    feedback.textContent = 'This browser could not save the prototype account.';
+                }
+            } else {
+                let account = null;
+                try { account = JSON.parse(localStorage.getItem('scanserve.mock.admin.account') ?? 'null'); } catch { account = null; }
+                if (!account) { feedback.textContent = 'No prototype administrator account found. Choose Sign up first.'; }
+                else if (account.email !== email || account.password !== passwordValue) { feedback.textContent = 'Email or password is incorrect.'; }
+                else {
+                    localStorage.setItem('scanserve.mock.admin.session', JSON.stringify({ name: account.name, email: account.email, signedInAt: new Date().toISOString() }));
+                    window.location.assign('/admin/dashboard');
+                }
+            }
+            label.textContent = mode === 'signin' ? `Sign in as ${roleConfig[role].name}` : role === 'employee' ? 'Request account activation' : 'Request account access';
+        }, 450);
     });
     render();
 })();
