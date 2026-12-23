@@ -1,0 +1,378 @@
+:root {
+    --ss-navy: #243b6b;
+    --ss-navy-hover: #1b2e55;
+    --ss-green: #229a4b;
+    --ss-green-hover: #1b7f3d;
+    --ss-green-soft: #e6f6ec;
+    --ss-green-text: #187a3b;
+    --ss-bg: #f8fafc;
+    --ss-footer-bg: #f2f2f2;
+    --ss-text-dark: #111827;
+    --ss-text-muted: #5a6678;
+    --ss-border: #d9e0e8;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--ss-bg);
+    color: var(--ss-text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hero Section */
+.hero-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+/* Centered hero layout with 100px gap on desktop */
+.hero-columns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12rem;
+    flex-wrap: nowrap;
+}
+
+.hero-left {
+    max-width: 490px;
+    width: 100%;
+}
+
+.hero-right {
+    max-width: 440px;
+    width: 100%;
+}
+
+/* Brand Logo */
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+}
+.brand-text {
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+.brand-text .scan {
+    color: #1f3564;
+}
+.brand-text .serve {
+    color: var(--ss-green);
+}
+
+/* Pill Badge */
+.audience-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: var(--ss-green-soft);
+    color: var(--ss-green-text);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    margin-bottom: 1.4rem;
+}
+
+/* Headline & Copy */
+.hero-title {
+    font-size: clamp(2.15rem, 3.8vw, 3.1rem);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -0.03em;
+    color: #111827;
+    margin-bottom: 1.25rem;
+}
+.hero-subtitle {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ss-text-muted);
+    max-width: 470px;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn-ss-green {
+    background-color: var(--ss-green);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.8rem 1.6rem;
+    border-radius: 0.5rem;
+    border: none;
+    transition: all 0.2s ease;
+}
+.btn-ss-green:hover {
+    background-color: var(--ss-green-hover);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(34, 154, 75, 0.22);
+}
+
+.btn-ss-navy {
+    background-color: var(--ss-navy);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.72rem 1.25rem;
+    border-radius: 0.5rem;
+    border: none;
+    transition: all 0.2s ease;
+}
+.btn-ss-navy:hover {
+    background-color: var(--ss-navy-hover);
+    color: #fff;
+}
+
+.btn-ss-outline-green {
+    background-color: #fff;
+    color: var(--ss-green);
+    border: 1.5px solid #6bc48a;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 0.68rem 1.25rem;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+}
+.btn-ss-outline-green:hover {
+    background-color: var(--ss-green-soft);
+    color: var(--ss-green-hover);
+    border-color: var(--ss-green);
+}
+
+/* Auth Card (shared width & max-height) */
+.login-card {
+    background: #fff;
+    border: 1px solid #eef2f6;
+    border-radius: 1rem;
+    padding: 2.3rem 1.75rem 1.85rem 2rem;
+    box-shadow: 0 14px 40px rgba(17, 24, 39, 0.06);
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    max-height: 520px;
+}
+.login-card h2 {
+    font-size: 1.38rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #111827;
+    margin-bottom: 0.35rem;
+}
+.login-card .card-subtitle {
+    font-size: 0.87rem;
+    color: var(--ss-text-muted);
+    margin-bottom: 1.25rem;
+}
+
+/* Scrollable form container when content exceeds max-height */
+.card-scroll-body {
+    overflow-y: auto;
+    padding-right: 0.5rem;
+    margin-right: -0.25rem;
+    flex: 1;
+}
+.card-scroll-body::-webkit-scrollbar {
+    width: 6px;
+}
+.card-scroll-body::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 999px;
+}
+.card-scroll-body::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+}
+.card-scroll-body::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Form Inputs */
+.form-label {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.4rem;
+}
+.input-icon-group {
+    position: relative;
+}
+.input-icon-group .leading-icon {
+    position: absolute;
+    left: 0.9rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8b95a5;
+    font-size: 1rem;
+    pointer-events: none;
+}
+.input-icon-group .form-control {
+    padding: 0.65rem 0.9rem 0.65rem 2.5rem;
+    font-size: 0.9rem;
+    border-radius: 0.45rem;
+    border: 1px solid var(--ss-border);
+    color: #1f2937;
+}
+.input-icon-group .form-control:focus {
+    border-color: var(--ss-navy);
+    box-shadow: 0 0 0 3px rgba(36, 59, 107, 0.12);
+}
+.password-toggle {
+    position: absolute;
+    right: 0.85rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6b7280;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0;
+    cursor: pointer;
+}
+.password-toggle:hover {
+    color: var(--ss-navy);
+}
+
+.form-check-label {
+    font-size: 0.83rem;
+    color: #374151;
+}
+.forgot-link {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--ss-navy);
+    text-decoration: none;
+}
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Divider */
+.divider-or {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #9ca3af;
+    font-size: 0.78rem;
+    margin: 1rem 0;
+}
+.divider-or::before,
+.divider-or::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #e5e7eb;
+}
+.divider-or span {
+    padding: 0 0.75rem;
+}
+
+.pairing-note {
+    font-size: 0.78rem;
+    color: #6b7280;
+    text-align: center;
+    margin-top: 1rem;
+}
+.pairing-note a {
+    color: #1f2937;
+    font-weight: 600;
+    text-decoration: none;
+}
+.pairing-note a:hover {
+    color: var(--ss-navy);
+    text-decoration: underline;
+}
+
+/* Bottom Info Bar */
+.top-section {
+    background-color: var(--ss-footer-bg);
+    border-bottom: 1px solid #e5e9f0;
+    padding: 2rem 0 1.8rem;
+}
+.nav-pills-custom {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+}
+.nav-pills-custom .nav-link {
+    background-color: #fff;
+    color: #1f2937;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 0.62rem 1.45rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 16px rgb(48 69 123);
+    transition: all 0.2s ease;
+}
+.nav-pills-custom .nav-link i {
+    color: var(--ss-navy);
+    font-size: 1rem;
+}
+.nav-pills-custom .nav-link:hover {
+    border-color: #cbd5e1;
+    transform: translateY(-1px);
+}
+.nav-pills-custom .nav-link.active {
+    background-color: var(--ss-navy);
+    color: #fff;
+    border-color: var(--ss-navy);
+    box-shadow: 0 4px 12px rgba(36, 59, 107, 0.2);
+}
+.nav-pills-custom .nav-link.active i {
+    color: #fff;
+}
+.tab-hint {
+    font-size: 0.82rem;
+    font-style: italic;
+    color: #64748b;
+    margin-top: 1.1rem;
+}
+.info-panel {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.85rem;
+    padding: 1.5rem;
+    margin: 1.5rem auto;
+    width: 86%;
+    box-shadow: 0 4px 16px rgb(48 69 123);
+}
+
+/* Stack cleanly on tablets and mobile */
+@media (max-width: 991.98px) {
+    .hero-wrapper {
+        padding: 2.5rem 0;
+    }
+    .hero-columns {
+        flex-direction: column;
+        gap: 2.5rem;
+        text-align: center;
+    }
+    .hero-left .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hero-right {
+        max-width: 440px;
+    }
+}

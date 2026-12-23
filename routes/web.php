@@ -3,8 +3,12 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('index');
-});
+    return view('auth.sign-in');
+})->name('index');
+
+Route::get('/sign-up', function () {
+    return view('auth.sign-up');
+})->name('sign-up');
 
 Route::view('/how-it-works', 'placeholder', [
     'title' => 'How It Works',
