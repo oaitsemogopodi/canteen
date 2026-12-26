@@ -284,9 +284,9 @@ body {
 }
 
 .pairing-note {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: #6b7280;
-    text-align: center;
+    /*text-align: center;*/
     margin-top: 1rem;
 }
 .pairing-note a {

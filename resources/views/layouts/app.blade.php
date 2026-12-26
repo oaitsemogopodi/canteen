@@ -284,11 +284,10 @@
                         Stop duplicate claims, eliminate paper tickets, and sync orders directly in real time.
                     </p>
 
-                    <!-- Primary CTA 
-                    <a href="#" class="btn btn-ss-green d-inline-flex align-items-center gap-2">
-                        Register Your Catering Business
-                        <i class="bi bi-arrow-right"></i>
-                    </a>-->
+                    <p class="pairing-note mb-0">
+                        &copy; {{ date('Y') }} ScanServe. All Rights Reserved. <br> Designed &amp; Developed by 
+                        <a href="https://sapphirepillars.com" target="_blank" rel="noopener noreferrer">Sapphire Pillars</a>
+                    </p>
 
                 </div>
 
