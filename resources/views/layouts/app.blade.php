@@ -64,19 +64,21 @@
             <div class="tab-content" id="infoTabsContent">
                 <!-- Features -->
                 <div class="tab-pane fade" id="features-pane" role="tabpanel" aria-labelledby="features-tab">
-                    <div class="info-panel">
-                        <div class="row g-4 text-center text-md-start">
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-2"><i class="bi bi-qr-code-scan text-success me-2"></i>RFID &amp; QR Verification</h6>
-                                <p class="small text-muted mb-0">Instant tap-or-scan employee validation prevents duplicate meal claims and buddy punching.</p>
-                            </div>
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-2"><i class="bi bi-display text-primary me-2"></i>Real-Time Kitchen Sync</h6>
-                                <p class="small text-muted mb-0">Orders flow directly from kiosk tablets to kitchen displays to eliminate paper tickets and bottlenecks.</p>
-                            </div>
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-2"><i class="bi bi-buildings text-success me-2"></i>Multi-Tenant Billing</h6>
-                                <p class="small text-muted mb-0">Manage multiple corporate clients, meal subsidies, and automated monthly invoicing from one dashboard.</p>
+                    <div class="info-panel-collapse">
+                        <div class="info-panel">
+                            <div class="row g-4 text-center text-md-start">
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-2"><i class="bi bi-qr-code-scan text-success me-2"></i>RFID &amp; QR Verification</h6>
+                                    <p class="small text-muted mb-0">Instant tap-or-scan employee validation prevents duplicate meal claims and buddy punching.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-2"><i class="bi bi-display text-primary me-2"></i>Real-Time Kitchen Sync</h6>
+                                    <p class="small text-muted mb-0">Orders flow directly from kiosk tablets to kitchen displays to eliminate paper tickets and bottlenecks.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-2"><i class="bi bi-buildings text-success me-2"></i>Multi-Tenant Billing</h6>
+                                    <p class="small text-muted mb-0">Manage multiple corporate clients, meal subsidies, and automated monthly invoicing from one dashboard.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -84,22 +86,24 @@
 
                 <!-- How It Works -->
                 <div class="tab-pane fade" id="how-pane" role="tabpanel" aria-labelledby="how-tab">
-                    <div class="info-panel">
-                        <div class="row g-4 text-center">
-                            <div class="col-md-4">
-                                <span class="badge bg-success-subtle text-success rounded-pill mb-2">Step 1</span>
-                                <h6 class="fw-bold">Pair Kiosk Terminal</h6>
-                                <p class="small text-muted mb-0">Connect your Android/iPad cafeteria tablet using your secure Terminal Pairing Link.</p>
-                            </div>
-                            <div class="col-md-4">
-                                <span class="badge bg-primary-subtle text-primary rounded-pill mb-2">Step 2</span>
-                                <h6 class="fw-bold">Employee Scans Card</h6>
-                                <p class="small text-muted mb-0">Staff tap their RFID badge or scan a QR code; eligibility and meal limits are verified in milliseconds.</p>
-                            </div>
-                            <div class="col-md-4">
-                                <span class="badge bg-success-subtle text-success rounded-pill mb-2">Step 3</span>
-                                <h6 class="fw-bold">Serve &amp; Reconcile</h6>
-                                <p class="small text-muted mb-0">The kitchen prepares the meal immediately while every transaction is logged for live reporting.</p>
+                    <div class="info-panel-collapse">
+                        <div class="info-panel">
+                            <div class="row g-4 text-center">
+                                <div class="col-md-4">
+                                    <span class="badge bg-success-subtle text-success rounded-pill mb-2">Step 1</span>
+                                    <h6 class="fw-bold">Pair Kiosk Terminal</h6>
+                                    <p class="small text-muted mb-0">Connect your Android/iPad cafeteria tablet using your secure Terminal Pairing Link.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <span class="badge bg-primary-subtle text-primary rounded-pill mb-2">Step 2</span>
+                                    <h6 class="fw-bold">Employee Scans Card</h6>
+                                    <p class="small text-muted mb-0">Staff tap their RFID badge or scan a QR code; eligibility and meal limits are verified in milliseconds.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <span class="badge bg-success-subtle text-success rounded-pill mb-2">Step 3</span>
+                                    <h6 class="fw-bold">Serve &amp; Reconcile</h6>
+                                    <p class="small text-muted mb-0">The kitchen prepares the meal immediately while every transaction is logged for live reporting.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -107,77 +111,102 @@
 
                 <!-- Contacts -->
                 <div class="tab-pane fade" id="contacts-pane" role="tabpanel" aria-labelledby="contacts-tab">
-                    <div class="info-panel">
-                        <div class="row g-4 align-items-center text-center text-md-start">
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-1"><i class="bi bi-envelope-at text-primary me-2"></i>Email Support</h6>
-                                <p class="small text-muted mb-0">support@scanserve.co.bw</p>
-                            </div>
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-1"><i class="bi bi-telephone text-success me-2"></i>Sales &amp; Onboarding</h6>
-                                <p class="small text-muted mb-0">+267 390 0000</p>
-                            </div>
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-1"><i class="bi bi-geo-alt text-primary me-2"></i>Location</h6>
-                                <p class="small text-muted mb-0">Gaborone, Botswana</p>
+                    <div class="info-panel-collapse">
+                        <div class="info-panel">
+                            <div class="row g-4 align-items-center text-center text-md-start">
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-envelope-at text-primary me-2"></i>Email Support</h6>
+                                    <p class="small text-muted mb-0">support@scanserve.co.bw</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-telephone text-success me-2"></i>Sales &amp; Onboarding</h6>
+                                    <p class="small text-muted mb-0">+267 390 0000</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-geo-alt text-primary me-2"></i>Location</h6>
+                                    <p class="small text-muted mb-0">Gaborone, Botswana</p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Pricing -->
-                <div class="tab-pane fade" id="pricing-pane" role="tabpanel" aria-labelledby="pricing-tab">
-                    <div class="info-panel">
-                        <div class="row g-4 text-center">
-                            <!-- Starter Plan -->
-                            <div class="col-md-4">
-                                <div class="p-3 h-100 rounded-3 border bg-light-subtle d-flex flex-column">
-                                    <h6 class="fw-bold mb-1">Starter</h6>
-                                    <p class="small text-muted mb-3">For single-site canteens</p>
-                                    <div class="fs-4 fw-bold text-dark mb-3">P499<span class="fs-6 fw-normal text-muted">/mo</span></div>
-                                    <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>1 Kiosk Terminal</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Up to 150 employees</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>QR &amp; RFID scanning</li>
-                                        <li><i class="bi bi-check2 text-success me-2"></i>Daily meal logs</li>
-                                    </ul>
-                                    <a href="#" class="btn btn-ss-outline-green btn-sm w-100">Get Started</a>
-                                </div>
-                            </div>
-
-                            <!-- Growth Plan (Popular) -->
-                            <div class="col-md-4">
-                                <div class="p-3 h-100 rounded-3 border border-success bg-white shadow-sm d-flex flex-column">
-                                    <div class="mb-1">
-                                        <span class="badge bg-success-subtle text-success rounded-pill">Most Popular</span>
+                <div class="tab-pane" id="pricing-pane" role="tabpanel" aria-labelledby="pricing-tab">
+                    <div class="info-panel-collapse">
+                        <div class="info-panel">
+                            <div class="row g-4 text-center">
+                                <!-- Option 1: Monthly Subscription (Start Small) -->
+                                <div class="col-md-4">
+                                    <div class="p-3 h-100 rounded-3 border bg-light-subtle d-flex flex-column">
+                                        <h6 class="fw-bold mb-1">Service Subscription</h6>
+                                        <p class="small text-muted mb-3">For startups &amp; single-site canteens</p>
+                                        <div class="fs-4 fw-bold text-dark mb-1">P1,250<span class="fs-6 fw-normal text-muted">/mo</span></div>
+                                        <div class="small bg-success-subtle text-success rounded-2 py-1 px-2 mb-3 fw-semibold">
+                                            Or P12,500/year &bull; 2 Months Free.
+                                        </div>
+                                        <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Cloud hosting &amp; live updates</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Full RFID &amp; QR scanning suite</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Automated billing &amp; reports</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Ongoing technical support</li>
+                                            <li><i class="bi bi-check2 text-success me-2"></i>Cancel anytime — no lock-in </li>
+                                        </ul>
+                                        <a href="#" class="btn btn-ss-outline-green btn-sm w-100">Start Subscription</a>
                                     </div>
-                                    <h6 class="fw-bold mb-1">Business</h6>
-                                    <p class="small text-muted mb-3">For growing catering teams</p>
-                                    <div class="fs-4 fw-bold text-dark mb-3">P1,299<span class="fs-6 fw-normal text-muted">/mo</span></div>
-                                    <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Up to 5 Kiosk Terminals</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Up to 1,000 employees</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Real-time kitchen display</li>
-                                        <li><i class="bi bi-check2 text-success me-2"></i>Automated billing exports</li>
-                                    </ul>
-                                    <a href="#" class="btn btn-ss-green btn-sm w-100">Start Free Trial</a>
+                                </div>
+
+                                <!-- Option 2: 1-Year Hire Purchase (Flexible Ownership) -->
+                                <div class="col-md-4">
+                                    <div class="p-3 h-100 rounded-3 border border-success bg-white shadow-sm d-flex flex-column">
+                                        <div class="mb-1">
+                                            <span class="badge bg-success-subtle text-success rounded-pill">Flexible Ownership</span>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">1-Year Hire Purchase</h6>
+                                        <p class="small text-muted mb-3">For growing catering teams</p>
+                                        <div class="fs-4 fw-bold text-dark mb-1">P3,250<span class="fs-6 fw-normal text-muted">/mo</span></div>
+                                        <p class="small text-muted mb-3">12 months &bull; P39,000 total</p>
+                                        <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Spread payments over 12 months</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Full ownership after final payment</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Real-time kitchen sync included</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Priority support during term</li>
+                                            <li><i class="bi bi-check2 text-success me-2"></i>1st year hosting &amp; updates included</li>
+                                        </ul>
+                                        <a href="#" class="btn btn-ss-green btn-sm w-100">Apply for Plan</a>
+                                    </div>
+                                </div>
+
+                                <!-- Option 3: Once-Off Purchase (Full Ownership) -->
+                                <div class="col-md-4">
+                                    <div class="p-3 h-100 rounded-3 border bg-light-subtle d-flex flex-column">
+                                        <div class="mb-1">
+                                            <span class="badge bg-primary-subtle text-primary rounded-pill">Instant Ownership</span>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Once-Off Purchase</h6>
+                                        <p class="small text-muted mb-3">For established &amp; corporate canteens</p>
+                                        <div class="fs-4 fw-bold text-dark mb-1">P35,000<span class="fs-6 fw-normal text-muted"> once-off</span></div>
+                                        <p class="small text-success fw-semibold mb-3">Save P4,000 vs. Hire Purchase</p>
+                                        <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Lifetime software license</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Full RFID &amp; QR scanning suite</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Initial setup &amp; onboarding</li>
+                                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>No recurring license fees</li>
+                                            <li><i class="bi bi-check2 text-success me-2"></i>1st year hosting &amp; updates included</li>
+                                        </ul>
+                                        <a href="#contacts-tab" class="btn btn-ss-navy btn-sm w-100" onclick="document.getElementById('contacts-tab').click();">Contact Sales</a>
+                                    </div>
                                 </div>
                             </div>
 
-                            <!-- Enterprise Plan -->
-                            <div class="col-md-4">
-                                <div class="p-3 h-100 rounded-3 border bg-light-subtle d-flex flex-column">
-                                    <h6 class="fw-bold mb-1">Enterprise</h6>
-                                    <p class="small text-muted mb-3">For multi-tenant caterers</p>
-                                    <div class="fs-4 fw-bold text-dark mb-3">Custom</div>
-                                    <ul class="list-unstyled small text-muted text-start mx-auto mb-3 flex-grow-1">
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Unlimited terminals</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Multiple corporate clients</li>
-                                        <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Custom subsidy rules</li>
-                                        <li><i class="bi bi-check2 text-success me-2"></i>Dedicated onboarding</li>
-                                    </ul>
-                                    <a href="#contacts-tab" class="btn btn-ss-navy btn-sm w-100" onclick="document.getElementById('contacts-tab').click();">Contact Sales</a>
-                                </div>
+                            <!-- Upgrade Path & Add-Ons Note -->
+                            <div class="border-top mt-4 pt-3">
+                                <p class="small text-muted mb-1">
+                                    <i class="bi bi-arrow-up-right-circle text-success me-1"></i>
+                                    <strong>Start small, upgrade later:</strong> Upgrade from the Monthly Subscription to Once-Off or Hire 
+                                    Purchase anytime.
+                                    
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -185,46 +214,48 @@
 
                 <!-- Terminal Pairing -->
                 <div class="tab-pane fade" id="terminal-pane" role="tabpanel" aria-labelledby="terminal-tab">
-                    <div class="info-panel">
-                        <div class="row g-4 align-items-center text-center text-md-start">
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-1"><i class="bi bi-pc-display-horizontal text-primary me-2"></i>Terminal Pairing</h6>
-                                <p class="small text-muted mb-0">Securely pair your cafeteria tablet to your ScanServe account using a unique pairing code.</p>
-                            </div>
-                            <div class="col-md-4">
-                                <h6 class="fw-bold mb-1"><i class="bi bi-tablet me-1"></i> Kiosk &amp; Kitchen Device Setup</h6>
-                                <p class="small text-muted mb-2">
-                                    Enter the 8-character pairing code from Admin to link this device to your ScanServe account. 
-                                </p>
-                            </div>
-                            <div class="col-md-4">
-                                <form method="POST" action="{{ Route::has('kiosk.pair') ? route('kiosk.pair') : '#' }}">
-                                    @csrf
-                                    <label for="pairing_code" class="form-label small fw-bold text-dark">
-                                        Terminal Pairing Code
-                                    </label>
-                                    <div class="input-group mb-2">
-                                        <input
-                                            type="text"
-                                            id="pairing_code"
-                                            name="pairing_code"
-                                            value="{{ old('pairing_code') }}"
-                                            maxlength="8"
-                                            class="form-control pairing-code-input @error('pairing_code') is-invalid @enderror"
-                                            placeholder="KGL-842"
-                                            required
-                                        >
-                                        <button type="submit" class="btn btn-ss-navy px-3">
-                                            Pair Device <i class="bi bi-arrow-right ms-1"></i>
-                                        </button>
-                                        @error('pairing_code')
-                                            <div class="invalid-feedback">{{ $message }}</div>
-                                        @enderror
-                                    </div>
-                                    <p class="text-ss-gray mb-0" style="font-size: 0.75rem;">
-                                        <i class="bi bi-shield-lock me-1 text-ss-green"></i> Sets a secure device cookie valid until revoked by an admin.
+                    <div class="info-panel-collapse">
+                        <div class="info-panel">
+                            <div class="row g-4 align-items-center text-center text-md-start">
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-pc-display-horizontal text-primary me-2"></i>Terminal Pairing</h6>
+                                    <p class="small text-muted mb-0">Securely pair your cafeteria tablet to your ScanServe account using a unique pairing code.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-tablet me-1"></i> Kiosk &amp; Kitchen Device Setup</h6>
+                                    <p class="small text-muted mb-2">
+                                        Enter the 8-character pairing code from Admin to link this device to your ScanServe account. 
                                     </p>
-                                </form>
+                                </div>
+                                <div class="col-md-4">
+                                    <form method="POST" action="{{ Route::has('kiosk.pair') ? route('kiosk.pair') : '#' }}">
+                                        @csrf
+                                        <label for="pairing_code" class="form-label small fw-bold text-dark">
+                                            Terminal Pairing Code
+                                        </label>
+                                        <div class="input-group mb-2">
+                                            <input
+                                                type="text"
+                                                id="pairing_code"
+                                                name="pairing_code"
+                                                value="{{ old('pairing_code') }}"
+                                                maxlength="8"
+                                                class="form-control pairing-code-input @error('pairing_code') is-invalid @enderror"
+                                                placeholder="KGL-842"
+                                                required
+                                            >
+                                            <button type="submit" class="btn btn-ss-navy px-3">
+                                                Pair Device <i class="bi bi-arrow-right ms-1"></i>
+                                            </button>
+                                            @error('pairing_code')
+                                                <div class="invalid-feedback">{{ $message }}</div>
+                                            @enderror
+                                        </div>
+                                        <p class="text-ss-gray mb-0" style="font-size: 0.75rem;">
+                                            <i class="bi bi-shield-lock me-1 text-ss-green"></i> Sets a secure device cookie valid until revoked by an admin.
+                                        </p>
+                                    </form>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -284,10 +315,10 @@
                         Stop duplicate claims, eliminate paper tickets, and sync orders directly in real time.
                     </p>
 
-                    <p class="pairing-note mb-0">
+                    <!--<p class="pairing-note mb-0">
                         &copy; {{ date('Y') }} ScanServe. All Rights Reserved. <br> Designed &amp; Developed by 
                         <a href="https://sapphirepillars.com" target="_blank" rel="noopener noreferrer">Sapphire Pillars</a>
-                    </p>
+                    </p>-->
 
                 </div>
 
@@ -311,6 +342,22 @@
             </div>
         </div>
     </main>
+
+    <!-- Bottom Copyright & Legal Links -->
+    <!-- Bottom Copyright & Legal Links -->
+    <section class="py-2 border-top border-light-subtle text-secondary" style="background-color: var(--ss-footer-bg);">
+        <div class="container">
+            <div class="row justify-content-center align-items-center g-3 small">
+                <div class="col-auto"> 
+                    &copy; {{ date('Y') }} ScanServe. All Rights Reserved.
+                </div>
+                <div class="col-auto">
+                    <span class="text-decoration-none">Designed by</span> 
+                    <a href="#" class="text-dark text-decoration-none hover-primary">Sapphire Pillars</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
