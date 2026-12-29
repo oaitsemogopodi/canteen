@@ -12,13 +12,24 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->string('email')->unique();
-            $table->timestamp('email_verified_at')->nullable();
+            $table->binary('user_id', 16)->primary();
+            $table->binary('company_id', 16); // Matches companies.id
+            $table->binary('user_profile', 16)->nullable(); // Make nullable if created later
+            $table->string('username')->unique('username');
             $table->string('password');
-            $table->rememberToken();
+            $table->string('email')->unique('email');
+            $table->timestamp('email_verified_at')->nullable();
+            $table->string('account_type', 20)->default('user');
+            $table->string('remember_token', 100)->nullable();
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
+
+            $table->unique(['username', 'account_type'], 'unique_user');
+
+            $table->foreign('company_id')
+                ->references('company_id')
+                ->on('companies')
+                ->cascadeOnDelete();
         });
 
         Schema::create('password_reset_tokens', function (Blueprint $table) {

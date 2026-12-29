@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Sign In | ScanServe')
+@section('title', ' ScanServe')
 
 @section('card-title', 'Sign In to Your Dashboard')
 @section('card-subtitle', 'Set up your company workspace and start managing your canteen operations effortlessly.')
