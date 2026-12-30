@@ -27,7 +27,6 @@
                     name="company_name"
                     value="{{ old('company_name') }}"
                     class="form-control @error('company_name') is-invalid @enderror"
-                    placeholder="Savanna Catering"
                     required
                     autofocus
                 >
@@ -48,7 +47,6 @@
                     name="name"
                     value="{{ old('name') }}"
                     class="form-control @error('name') is-invalid @enderror"
-                    placeholder="Thabo Molefe"
                     required
                     autocomplete="name"
                 >
@@ -69,7 +67,6 @@
                     name="email"
                     value="{{ old('email') }}"
                     class="form-control @error('email') is-invalid @enderror"
-                    placeholder="admin@company.co.bw"
                     required
                     autocomplete="email"
                 >
@@ -90,7 +87,6 @@
                     name="phone"
                     value="{{ old('phone') }}"
                     class="form-control @error('phone') is-invalid @enderror"
-                    placeholder="+267 71 234 567"
                     required
                 >
             </div>
@@ -109,7 +105,6 @@
                     id="password"
                     name="password"
                     class="form-control pe-5 @error('password') is-invalid @enderror"
-                    placeholder="••••••••••••••"
                     required
                     autocomplete="new-password"
                 >
@@ -133,7 +128,6 @@
                     id="password_confirmation"
                     name="password_confirmation"
                     class="form-control pe-5"
-                    placeholder="••••••••••••••"
                     required
                     autocomplete="new-password"
                 >

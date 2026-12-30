@@ -4,6 +4,7 @@
 
 @section('card-title', 'Sign In to Your Dashboard')
 
+
 @section('form-content')
     <!-- Session Status Alert -->
     @if (session('status'))
@@ -26,7 +27,6 @@
                     name="email"
                     value="{{ old('email') }}"
                     class="form-control @error('email') is-invalid @enderror"
-                    placeholder="admin@company.co.bw"
                     required
                     autofocus
                     autocomplete="username"
@@ -47,7 +47,6 @@
                     id="password"
                     name="password"
                     class="form-control pe-5 @error('password') is-invalid @enderror"
-                    placeholder="••••••••••••••"
                     required
                     autocomplete="current-password"
                 >
@@ -69,10 +68,7 @@
                     Remember me
                 </label>
             </div>
-            @if (Route::has('password.request'))
-                <a href="" class="forgot-link">Forgot password?</a>
-            @endif
-        </div>
+</div>
 
         <!-- Submit Button -->
         <button type="submit" class="btn btn-ss-navy w-100">
@@ -80,13 +76,6 @@
         </button>
     </form>
 
-    <!-- Divider -->
-    <div class="divider-or">
-        <span>or</span>
-    </div>
-
-    <!-- Register Secondary Button -->
-    <a href="{{ route('sign-up') }}" class="btn btn-ss-outline-green w-100">
-        Dont't have an account? Register Now
-    </a>
+    <p class="register-prompt">Don't have an account? <a href="{{ route('sign-up') }}">Register now</a></p>
 @endsection
+
